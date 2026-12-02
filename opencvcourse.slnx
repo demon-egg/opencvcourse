@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="opencvcourse/opencvcourse.vcxproj" Id="dd1357bf-de8c-4171-bd40-3a09e7cebc2d" />
+</Solution>
